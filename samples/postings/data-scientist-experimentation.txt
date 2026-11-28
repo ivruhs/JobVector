@@ -1,0 +1,21 @@
+Data Scientist, Experimentation at Example Grocery
+
+Our experimentation team helps product squads decide what to ship. You'll design tests, analyse results and build the models that tell us who our customers are.
+
+Responsibilities
+- Design, run and analyse A/B tests with product managers, including sample size and guardrail metrics
+- Build predictive models for churn, lifetime value and demand forecasting
+- Write production-quality SQL and maintain data models in dbt
+- Present findings clearly to non-technical stakeholders
+- Improve our experimentation platform and analysis templates
+
+Requirements
+- 3+ years in a data science or analytics role
+- Strong SQL and Python (pandas, scikit-learn, statsmodels)
+- Solid grounding in statistics: hypothesis testing, regression, Bayesian methods a plus
+- Experience with a BI tool such as Looker or Tableau
+- Degree in statistics, mathematics, computer science or a related field
+
+Nice to have
+- Experience with causal inference methods
+- Spark or BigQuery at scale

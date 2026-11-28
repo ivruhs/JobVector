@@ -1,54 +1,35 @@
-import {
-  BrowserRouter as Router,
-  Routes,
-  Route,
-  Navigate,
-} from "react-router-dom";
-import { AnimatePresence } from "framer-motion";
-import { useSelector } from "react-redux";
-import { ToastContainer } from "react-toastify";
-import Login from "./pages/Login";
-import Register from "./pages/Register";
-import Home from "./pages/Home";
+import { lazy, Suspense } from "react";
+import { BrowserRouter, Route, Routes } from "react-router";
+import { AppLayout, GuestOnly } from "./components/Guards";
+import Landing from "./pages/Landing";
+import { Login, Register } from "./pages/Auth";
+import NotFound from "./pages/NotFound";
 
-import Navbar from "./components/Navbar";
-import UpdateProfile from "./pages/UpdateProfile";
-import ResumeAnalyzer from "./pages/ResumeAnalyzer";
-import AnalysisResults from "./components/AnalysisResults";
+// Signed-in screens load on demand; the landing page stays light.
+const Reports = lazy(() => import("./pages/Reports"));
+const NewAnalysis = lazy(() => import("./pages/NewAnalysis"));
+const ReportView = lazy(() => import("./pages/ReportView"));
+const Settings = lazy(() => import("./pages/Settings"));
 
-function App() {
-  const { userInfo } = useSelector((state) => state.auth);
-  const isAuthenticated = Boolean(userInfo);
-
+export default function App() {
   return (
-    <Router>
-      <div className="min-h-screen bg-gray-50">
-        <ToastContainer />
-        <AnimatePresence mode="wait">
-          {isAuthenticated ? (
-            <>
-              <Navbar />
-              <Routes>
-                <Route path="/" element={<Home />} />
-
-                <Route path="/profile" element={<UpdateProfile />} />
-                <Route path="/job-ai" element={<ResumeAnalyzer />} />
-                <Route path="/analysis-results" element={<AnalysisResults />} />
-                <Route path="/login" element={<Navigate to="/" replace />} />
-                <Route path="/register" element={<Navigate to="/" replace />} />
-              </Routes>
-            </>
-          ) : (
-            <Routes>
-              <Route path="/login" element={<Login />} />
-              <Route path="/register" element={<Register />} />
-              <Route path="*" element={<Navigate to="/login" replace />} />
-            </Routes>
-          )}
-        </AnimatePresence>
-      </div>
-    </Router>
+    <BrowserRouter>
+      <Suspense fallback={<div className="checking" />}>
+        <Routes>
+          <Route path="/" element={<Landing />} />
+          <Route element={<GuestOnly />}>
+            <Route path="/login" element={<Login />} />
+            <Route path="/register" element={<Register />} />
+          </Route>
+          <Route element={<AppLayout />}>
+            <Route path="/reports" element={<Reports />} />
+            <Route path="/reports/new" element={<NewAnalysis />} />
+            <Route path="/reports/:id" element={<ReportView />} />
+            <Route path="/settings" element={<Settings />} />
+          </Route>
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </Suspense>
+    </BrowserRouter>
   );
 }
-
-export default App;

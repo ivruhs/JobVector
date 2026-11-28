@@ -1,0 +1,21 @@
+Senior Frontend Engineer at Example Commerce
+
+We build the storefront and the merchant dashboard used by 20,000 independent shops. You'll own large parts of the React codebase and help shape our design system.
+
+What you'll do
+- Build features in React and TypeScript across the storefront and merchant dashboard
+- Evolve our component library and design system with the design team
+- Make pages fast: measure Core Web Vitals and fix what slows them down
+- Keep the product accessible to WCAG 2.1 AA
+- Review code and mentor other frontend engineers
+
+What we're looking for
+- 4+ years building production web apps with React and TypeScript
+- Deep knowledge of CSS and responsive layout
+- Experience with automated testing (Jest, Testing Library, Playwright or Cypress)
+- Experience working closely with designers in Figma
+
+Nice to have
+- Next.js or another server-rendering framework
+- GraphQL
+- Experience with web performance tooling such as Lighthouse or WebPageTest

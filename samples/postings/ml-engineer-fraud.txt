@@ -1,0 +1,19 @@
+Machine Learning Engineer, Fraud Detection at Example Bank
+
+You'll build and ship models that catch fraudulent card transactions in real time.
+
+Responsibilities
+- Train and evaluate gradient-boosted and deep learning models on transaction data
+- Build feature pipelines in Python with Spark and Airflow
+- Deploy models behind low-latency APIs and monitor drift in production
+- Work with the payments team to integrate scoring into the authorisation flow
+
+Requirements
+- 3+ years of Python for machine learning (pandas, scikit-learn, PyTorch or TensorFlow)
+- Experience with Spark or another distributed data processing engine
+- Solid SQL and experience with large datasets
+- Degree in computer science, statistics or a related field
+
+Nice to have
+- Experience in payments or fraud
+- MLOps tooling such as MLflow or Kubeflow

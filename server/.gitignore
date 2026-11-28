@@ -1,10 +1,6 @@
-# Root-level ignores
 node_modules/
-
 .env
+.env.*
+!.env.example
 *.log
-
-# Ignore Vite build in client
-client/node_modules/
-client/dist/
-
+.vercel

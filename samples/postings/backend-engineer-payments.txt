@@ -1,0 +1,21 @@
+Senior Backend Engineer, Payments Platform at Example Pay
+
+About the role
+We move money for 4,000 merchants. You'll join the payments platform team that owns settlement, refunds and the internal ledger.
+
+What you'll do
+- Design and build Node.js (TypeScript) services that process card and bank transfers
+- Own PostgreSQL schemas for ledgers and tune queries under load
+- Run services on AWS (ECS or EKS) and take part in an on-call rotation
+- Mentor engineers through code review and design discussions
+
+Requirements
+- 4+ years building backend services in production, ideally in payments or fintech
+- Strong PostgreSQL: schema design, indexing, query optimisation
+- Experience with Redis or another cache
+- Experience writing automated tests and CI pipelines
+
+Nice to have
+- Kafka or another event streaming platform
+- Infrastructure as code with Terraform
+- Knowledge of PCI DSS
